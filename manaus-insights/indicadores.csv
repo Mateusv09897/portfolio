@@ -1,0 +1,7 @@
+categoria,indicador,valor,unidade,ano,descricao
+População,População no último censo,2063689,pessoas,2022,Contagem de moradores no Censo Demográfico.
+População,Densidade demográfica,181.01,hab/km²,2022,Moradores por quilômetro quadrado no Censo.
+População,População estimada,2327101,pessoas,2026,Estimativa populacional do IBGE para o município.
+Educação,Escolarização de 6 a 14 anos,96.55,%,2022,Percentual de pessoas de 6 a 14 anos escolarizadas.
+Economia,PIB per capita,61855.15,R$,2023,Produto interno bruto dividido pela população estimada.
+Território,Área territorial,11278.893,km²,2025,Área territorial do município.
